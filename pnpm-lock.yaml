@@ -29,6 +29,9 @@ importers:
       '@ai-sdk/google':
         specifier: 4.0.0-beta.83
         version: 4.0.0-beta.83(zod@4.4.3)
+      '@ai-sdk/openai':
+        specifier: 4.0.0-beta.74
+        version: 4.0.0-beta.74(zod@4.4.3)
       '@labjm/ai':
         specifier: workspace:^
         version: link:../../packages/ai
@@ -40,13 +43,13 @@ importers:
         version: link:../../packages/types
       '@vercel/connect':
         specifier: 0.2.2
-        version: 0.2.2(ai@7.0.0-beta.178(zod@4.4.3))(eve@0.11.4(ai@7.0.0-beta.178(zod@4.4.3))(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(next@16.2.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)(rollup@4.62.0))
+        version: 0.2.2(ai@7.0.0-beta.178(zod@4.4.3))(eve@0.11.6(ai@7.0.0-beta.178(zod@4.4.3))(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(next@16.2.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)(rollup@4.62.0))
       ai:
         specifier: 7.0.0-beta.178
         version: 7.0.0-beta.178(zod@4.4.3)
       eve:
-        specifier: ^0.11.3
-        version: 0.11.4(ai@7.0.0-beta.178(zod@4.4.3))(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(next@16.2.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)(rollup@4.62.0)
+        specifier: ^0.11.6
+        version: 0.11.6(ai@7.0.0-beta.178(zod@4.4.3))(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(next@16.2.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)(rollup@4.62.0)
       zod:
         specifier: 4.4.3
         version: 4.4.3
@@ -2899,8 +2902,8 @@ packages:
     resolution: {integrity: sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g==}
     engines: {node: '>=0.10.0'}
 
-  eve@0.11.4:
-    resolution: {integrity: sha512-gwJO+mIFj/LQL+D4WJTshPMUkK6cYXIA6ff1RML8I3rFOeIm1x/Mw6U8C+1Mx4o5HhWda38DnnlK84Bewqo/+Q==}
+  eve@0.11.6:
+    resolution: {integrity: sha512-GwQakJ9MmMAmqgcrQk36pwb4qez+S9Vmm5kSPxqD0zoGxIlUHPrcAFevj3tbw9U9PqNNBCLuzdahxTdgr5WfJA==}
     engines: {node: '>=24'}
     hasBin: true
     peerDependencies:
@@ -6734,12 +6737,12 @@ snapshots:
     dependencies:
       execa: 5.1.1
 
-  '@vercel/connect@0.2.2(ai@7.0.0-beta.178(zod@4.4.3))(eve@0.11.4(ai@7.0.0-beta.178(zod@4.4.3))(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(next@16.2.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)(rollup@4.62.0))':
+  '@vercel/connect@0.2.2(ai@7.0.0-beta.178(zod@4.4.3))(eve@0.11.6(ai@7.0.0-beta.178(zod@4.4.3))(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(next@16.2.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)(rollup@4.62.0))':
     dependencies:
       '@vercel/oidc': 3.6.1
     optionalDependencies:
       ai: 7.0.0-beta.178(zod@4.4.3)
-      eve: 0.11.4(ai@7.0.0-beta.178(zod@4.4.3))(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(next@16.2.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)(rollup@4.62.0)
+      eve: 0.11.6(ai@7.0.0-beta.178(zod@4.4.3))(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(next@16.2.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)(rollup@4.62.0)
 
   '@vercel/oidc@3.2.0': {}
 
@@ -7804,7 +7807,7 @@ snapshots:
 
   esutils@2.0.3: {}
 
-  eve@0.11.4(ai@7.0.0-beta.178(zod@4.4.3))(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(next@16.2.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)(rollup@4.62.0):
+  eve@0.11.6(ai@7.0.0-beta.178(zod@4.4.3))(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(next@16.2.9(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(react@19.2.7)(rollup@4.62.0):
     dependencies:
       ai: 7.0.0-beta.178(zod@4.4.3)
       nitro: 3.0.260610-beta(chokidar@4.0.3)(dotenv@16.0.3)(jiti@2.7.0)(rollup@4.62.0)
